@@ -33,3 +33,4 @@ In Powerpoint, I used the bar chart to colour code a new version of my numbered 
 For mapping the light levels in the library, I took a printed version of my convex map to the library and walked around the space, noting my experience of the light levels in each space (excluding the men’s bathroom which I left off this second map). I categorized spaces into three categories to make it visually comparable to the RA map. I then colour-coded a new version of my numbered convex map in Powerpoint using purple for least bright and most comfortable spaces, grey for medium light and slight discomfort, and gold for brightest spaces with greatest visual discomfort. 
 
 
+[introduction](index.md) [results](results.md) [sources](sources.md)
