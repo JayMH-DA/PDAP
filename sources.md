@@ -17,3 +17,5 @@ Osman, K.M., and Suliman, M. The Space Syntax Methodology: Fit and Misfits. Arch
 “Representations of space.” UCL Space Syntax. www.spacesyntax.online/applying-space-syntax/building-methods/representations-of-space/.
 
 “What is Spatial Analysis in Architecture? A Complete Guide.” (2026). illustrarch.com/architectural-styles/97484-spatial-analysis.html.
+
+[introduction](index.md) [methods](methods.md) [results](results.md)
