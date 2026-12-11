@@ -3,6 +3,7 @@
 While the depth of the JMC spaces indicate some privacy and seclusion that could imply less visual concerns, the RA map and the Light Levels Map both point to these spaces being directly adjacent to some of the most visually overstimulating areas. Additionally, comparing these two maps reveals a high visual disturbance pathway from spaces 5 through 38. Many of these spaces must be traversed for students to reach JMC rooms.
 
 ![image](libraryfloor_convexmapRA.jpg)
+![image](HeatMapLegend.png)
 
 On the RA map we can see spaces 5, 7, 11, 20, 19, 21, 27, 26, and 31are all more central rooms and are all either a part of the JMC or part of the pathway to reach JMC areas. These high RA levels correlate to high potential for these spaces being busy and visually overstimulating. 
 
