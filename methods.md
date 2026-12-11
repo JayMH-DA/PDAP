@@ -15,6 +15,7 @@ I then numbered the spaces (nodes) I created, beginning with the space closest t
 
 ### J-graph
 On another slide, I created a J-graph based on the numbered convex map. Using the main entrance as my base node, I linked nodes by shortest possible pathways. 
+![image](jgraph.png)
 
 ### Excel RA Calculation and Bar Chart
 
