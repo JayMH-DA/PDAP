@@ -33,6 +33,7 @@ Using the results of the RA calculations, I created a bar chart to visualize int
 
 ### RA Map
 
+![image](
 In Powerpoint, I used the bar chart to colour code a new version of my numbered convex map, using the same ranges and colours from the bar chart. This visual began to reveal a path of potential high traffic and busyness through the floorplan.
 
 ### Playful Mapping of Personal Experience of Light Levels
