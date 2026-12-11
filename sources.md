@@ -18,4 +18,5 @@ Osman, K.M., and Suliman, M. The Space Syntax Methodology: Fit and Misfits. Arch
 
 “What is Spatial Analysis in Architecture? A Complete Guide.” (2026). illustrarch.com/architectural-styles/97484-spatial-analysis.html.
 
+#### Website Navigation
 [introduction](index.md) [methods](methods.md) [results](results.md)
