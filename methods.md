@@ -1,0 +1,35 @@
+# Methods 
+The tools I used for doing my analysis and creating my maps were a combination of Microsoft Powerpoint and Excel. 
+
+
+### Convex Map
+I first retrieved the floor plan for the main floor of MacOdrum Library from their website. I then opened the image in Powerpoint to create a convex map. Due to the mostly open floorplan, I had to segment the spaces into the largest and least amount of convex spaces. To do this I created shapes overtop of the original floorplan, following the rule that all spaces must allow for visibility of all points from every point. I also made some assumptions:
+- exclude grey areas of the original floorplan marked as staff only spaces
+- use the main entrance as our base node
+- exclude emergency exits 
+- stairwells and elevators are their own nodes
+I then numbered the spaces (nodes) I created, beginning with the space closest to the base node.
+
+### J-graph
+On another slide, I created a J-graph based on the numbered convex map. Using the main entrance as my base node, I linked nodes by shortest possible pathways. 
+
+### Excel RA Calculation and Bar Chart
+
+In excel I created a data table of the number of steps between all the different nodes. I did this through using the J-graph to count the steps of the shortest possible pathways between nodes. Then I input the formulas into excel to calculate total steps, mean depth (MD), relative asymmetry (RA) and real relative symmetry (RRA).
+
+{insert excel link}
+
+Formulas:
+
+I was most interested in the RA because it indicates how integrated or isolated a space is in the floor plan. An RA closer to zero means that the space is more integrated. The more integrated a space is, the more likely it is to be high traffic and therefore busy. I did not end up using RRA because this measurement is not needed for a single level floorplan. Although, if I were to compare all the floors of MacOdrum library, RRA would be useful.
+
+Using the results of the RA calculations, I created a bar chart to visualize integration levels. I chose to split my data equally three ways and use shades of red to indicate the level of integration of a space. Darker red spaces are more central whereas more peripheral spaces are lighter. 
+
+### RA Map
+
+In Powerpoint, I used the bar chart to colour code a new version of my numbered convex map, using the same ranges and colours from the bar chart. This visual began to reveal a path of potential high traffic and busyness through the floorplan.
+
+### Playful Mapping of Personal Experience of Light Levels
+For mapping the light levels in the library, I took a printed version of my convex map to the library and walked around the space, noting my experience of the light levels in each space (excluding the men’s bathroom which I left off this second map). I categorized spaces into three categories to make it visually comparable to the RA map. I then colour-coded a new version of my numbered convex map in Powerpoint using purple for least bright and most comfortable spaces, grey for medium light and slight discomfort, and gold for brightest spaces with greatest visual discomfort. 
+
+
