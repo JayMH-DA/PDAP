@@ -24,6 +24,7 @@ Formulas:
 I was most interested in the RA because it indicates how integrated or isolated a space is in the floor plan. An RA closer to zero means that the space is more integrated. The more integrated a space is, the more likely it is to be high traffic and therefore busy. I did not end up using RRA because this measurement is not needed for a single level floorplan. Although, if I were to compare all the floors of MacOdrum library, RRA would be useful.
 
 ![image](barchart_RAforConvexSpaces.png)
+![image](HeatMapLegend.png)
 
 Using the results of the RA calculations, I created a bar chart to visualize integration levels. I chose to split my data equally three ways and use shades of red to indicate the level of integration of a space. Darker red spaces are more central whereas more peripheral spaces are lighter. 
 
