@@ -8,6 +8,9 @@ I first retrieved the floor plan for the main floor of MacOdrum Library from the
 - use the main entrance as our base node
 - exclude emergency exits 
 - stairwells and elevators are their own nodes
+
+![image](libraryfloor_convexmap.jpg)
+
 I then numbered the spaces (nodes) I created, beginning with the space closest to the base node.
 
 ### J-graph
