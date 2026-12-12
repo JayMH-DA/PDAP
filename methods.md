@@ -19,7 +19,7 @@ On another slide, I created a J-graph based on the numbered convex map. Using th
 
 ### Excel RA Calculation and Bar Chart
 
-In excel I created a data table of the number of steps between all the different nodes. I did this through using the J-graph to count the steps of the shortest possible pathways between nodes. Then I input the formulas into excel to calculate total steps, mean depth (MD), relative asymmetry (RA) and real relative symmetry (RRA).
+In excel I created a data table of the number of steps between all the different nodes. I did this using the J-graph to count the steps of the shortest possible pathways between nodes. Then I input the formulas into excel to calculate total steps, mean depth (MD), relative asymmetry (RA) and real relative symmetry (RRA).
 
 [Data Table: RA of MacOdrum main floor](RA_table.csv)
 
