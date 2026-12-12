@@ -23,7 +23,9 @@ In excel I created a data table of the number of steps between all the different
 
 [Data Table](RA_table.csv)
 
-Formulas:
+Formulas all drawn from Deblauwe and Asami et al. referenced on Sources page:
+
+
 
 I was most interested in the RA because it indicates how integrated or isolated a space is in the floor plan. An RA closer to zero means that the space is more integrated. The more integrated a space is, the more likely it is to be high traffic and therefore busy. I did not end up using RRA because this measurement is not needed for a single level floorplan. Although, if I were to compare all the floors of MacOdrum library, RRA would be useful.
 
