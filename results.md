@@ -26,4 +26,4 @@ Room size and visibility is also not considered in the convex maps. A visibility
 As mentioned in the Methods section, the Light Levels map only measures my personal experience with the light levels in the library. If this project were to be expanded on, I would still utilize playful mapping, but would do a collaborative mapping of the space with other students’ experiences of the lighting levels.
 
 #### Website Navigation
-[introduction](index.md) [methods](methods.md)  [sources](sources.md)
+[introduction](index.md) | [methods](methods.md) |  [sources](sources.md)
