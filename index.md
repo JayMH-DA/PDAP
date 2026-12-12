@@ -3,12 +3,12 @@
 
 For my personal digital archaeology project I was interested in examining how Carleton University’s MacOdrum Library is structurally set up for student movement through the space and the potential implications this design has for students with visual sensory issues. I broke visual sensory issues into two concerns: the busyness of a space and the brightness of a space. Busy places and brightness can be visually overwhelming or painful for students with a variety of concerns including those with autism spectrum disorder, chronic migraines, or history of head trauma. Therefore, a visual sensory map of the main floor of the library could provide some insight into the accessibility of the spaces. 
 
-I chose to focus on the main floor (fig. 1) for this mapping project as this floor is where the New Sun Joy Maclaren Adaptive Technology Centre (JMC) and their private study rooms are located. The JMC provides individual and group study spaces with assistive technologies to Carleton students who have registered their need for accommodations with Carleton University’s Paul Menton Centre. The intention is to create more accessible study spaces on campus. 
+I chose to focus on the main floor (Figure 1) for this mapping project as this floor is where the New Sun Joy Maclaren Adaptive Technology Centre (JMC) and their private study rooms are located. The JMC provides individual and group study spaces with assistive technologies to Carleton students who have registered their need for accommodations with Carleton University’s Paul Menton Centre. The intention is to create more accessible study spaces on campus. 
 
 
 ![image](MacOdrum-LV2-floorplan-2026Aug.png)
 
-fig. 1
+Figure 1: Original floorplan of the main level of MacOdrum Library (Floor 2)
 
 To determine the accessibility of the different spaces on the main floor of MacOdrum Library for students with visual sensory issues, I first use space syntax theory to analyse the relationships between rooms to determine potential busyness. Second, I use an alternative playful approach to mapping inspired by Hacigüzeller, to map my personal experiences of the different levels of brightness on the main floor as someone with photophobia. 
 
