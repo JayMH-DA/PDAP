@@ -32,6 +32,4 @@ Playful mapping is a form of alternative mapping that is mentioned in Hacigüzel
 For this project, I could have taken a more quantitative approach and attempted to measure the brightness levels in each space, however this would not capture the relative harm that someone with photophobia may subjectively experience in these spaces. The best approach seemed to be to tell a story through my own experience, as someone with photophobia, moving through these library spaces. The harshness of light levels could then be captured in some manner and potentially reflect the experiences of other students who have similar visual conditions.
 
 #### Website Navigation
-[methods](methods.md) 
-[results](results.md) 
-[sources](sources.md)
+[methods](methods.md) | [results](results.md) | [sources](sources.md)
