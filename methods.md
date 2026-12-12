@@ -21,7 +21,7 @@ On another slide, I created a J-graph based on the numbered convex map. Using th
 
 In excel I created a data table of the number of steps between all the different nodes. I did this through using the J-graph to count the steps of the shortest possible pathways between nodes. Then I input the formulas into excel to calculate total steps, mean depth (MD), relative asymmetry (RA) and real relative symmetry (RRA).
 
-{insert excel link}
+[Data Table](RA_table.csv)
 
 Formulas:
 
