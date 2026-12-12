@@ -3,7 +3,7 @@ The tools I used for doing my analysis and creating my maps were a combination o
 
 
 ### Convex Map
-I first retrieved the floor plan for the main floor of MacOdrum Library from their [website](https://library.carleton.ca/building/floor-2). I then opened the image in Powerpoint to create a convex map. Due to the mostly open floorplan, I had to segment the spaces into the largest and least amount of convex spaces. To do this I created shapes overtop of the original floorplan, following the rule that all spaces must allow for visibility of all points from every point. I also made some assumptions:
+I first retrieved the floor plan for the main floor of MacOdrum Library from their [website](https://library.carleton.ca/building/floor-2). I then opened the image in Powerpoint to create a convex map. Due to the mostly open floorplan, I had to segment the spaces into the largest and least amount of convex spaces. To do this I overlayed the shapes on the original floorplan, following the rule that all spaces must allow for visibility of all points from every point. I also made some assumptions:
 - exclude grey areas of the original floorplan marked as staff only spaces
 - use the main entrance as our base node
 - exclude emergency exits 
