@@ -29,10 +29,11 @@ Formulas all drawn from Deblauwe and Asami et al. referenced on [Sources](source
 
 I was most interested in the RA because it indicates how integrated or isolated a space is in the floor plan. RA values are between zero and one, where the closer to zero the value is the more integrated the space is. The more integrated a space is, the more likely it is to be high traffic and therefore busy. I did not use RRA in my analysis because this measurement is not needed for a single level floorplan, rather it would be used to compare buildings of different size.
 
+Using the results of the RA calculations, I created a bar chart to visualize integration levels. I chose to split my data equally three ways and use shades of red to indicate the level of integration of a space. Darker red spaces are more central whereas more peripheral spaces are lighter. 
+
 ![image](barchart_RAforConvexSpaces.png)
 ![image](HeatMapLegend.png)
 
-Using the results of the RA calculations, I created a bar chart to visualize integration levels. I chose to split my data equally three ways and use shades of red to indicate the level of integration of a space. Darker red spaces are more central whereas more peripheral spaces are lighter. 
 
 ### RA Map
 
