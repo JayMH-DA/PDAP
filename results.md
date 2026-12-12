@@ -8,6 +8,7 @@ While the depth of the JMC spaces indicate some privacy and seclusion that could
 On the RA map we can see spaces 5, 7, 11, 20, 19, 21, 27, 26, and 31are all more central rooms and are all either a part of the JMC or part of the pathway to reach JMC areas. These high RA levels correlate to high potential for these spaces being busy and visually overstimulating. 
 
 ![image](libraryfloor_lighting.jpg)
+![image](LightIntensityLegend.png)
 
 Additionally, the mapping of my experience of the light levels across different spaces on the main floor of the library demonstrates a strong correlation between spaces with low RA value (more central) and spaces with the most uncomfortably bright lighting. Exceptions of importance are spaces 26 and 27, which are JMC group study rooms. While these rooms are both indicated as central, they are the areas with the potential for lowest and most comfortable levels of light as all the lights in the room are controllable by students. Space 36, also has private study rooms within the space where students can control light levels, however, this is somewhat negated by the main space connecting these rooms having harsh bright lighting.
 
