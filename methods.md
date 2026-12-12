@@ -44,4 +44,4 @@ For mapping the light levels in the library, I took a printed version of my conv
 ![image](LightIntensityLegend.png)
 
 #### Website Navigation
-[introduction](index.md) [results](results.md) [sources](sources.md)
+[introduction](index.md) | [results](results.md) | [sources](sources.md)
