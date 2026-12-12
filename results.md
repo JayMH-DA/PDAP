@@ -1,6 +1,6 @@
 # Results: Comparing RA Map and Light Levels Map
 
-While the depth of the JMC spaces indicate some privacy and seclusion that could imply less visual concerns, the RA map and the Light Levels Map both point to these spaces being directly adjacent to some of the most visually overstimulating areas. Additionally, comparing these two maps reveals a high visual disturbance pathway from spaces 5 through 38. Many of these spaces must be traversed for students to reach JMC rooms.
+While the depth of the JMC spaces (circled in the image below) indicate some privacy and seclusion that could imply less visual concerns, the RA map and the Light Levels Map both point to these spaces being directly adjacent to some of the most visually overstimulating areas. Additionally, comparing these two maps reveals a high visual disturbance pathway from spaces 5 through 38. Many of these spaces must be traversed for students to reach JMC rooms.
 
 ![image](libraryfloor_convexmapRA.jpg)
 ![image](HeatMapLegend.png)
