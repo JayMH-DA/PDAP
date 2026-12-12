@@ -5,7 +5,7 @@ While the depth of the JMC spaces (circled in the image below) indicate some pri
 ![image](libraryfloor_convexmapRA.jpg)
 ![image](HeatMapLegend.png)
 
-On the RA map we can see spaces 5, 7, 11, 19, 20, 21, 26, 27, and 31are all more central rooms and are all either a part of the JMC or part of the pathway to reach JMC areas. These high RA levels correlate to high potential for these spaces being busy and visually overstimulating. 
+On the RA map we can see spaces 5, 7, 11, 19, 20, 21, 26, 27, and 31 are all more central rooms and are all either a part of the JMC or part of the pathway to reach JMC areas. These high RA levels correlate to high potential for these spaces being busy and visually overstimulating. 
 
 ![image](libraryfloor_lighting.jpg)
 ![image](LightIntensityLegend.png)
