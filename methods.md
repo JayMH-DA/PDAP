@@ -11,7 +11,7 @@ I first retrieved the floor plan for the main floor of MacOdrum Library from the
 
 ![image](libraryfloor_convexmap.jpg)
 
-I then numbered the spaces (nodes) I created, beginning with the space closest to the base node.
+I then numbered the spaces (nodes) I created, beginning with the space closest to the base node (⊕).
 
 ### J-graph
 On another slide, I created a J-graph based on the numbered convex map. Using the main entrance as my base node, I linked nodes by shortest possible pathways. 
